@@ -68,3 +68,14 @@ export function validateTaskDraft(draft, tasks, editingId = null) {
   }
   return { ok: true, value: { id, title, priority } };
 }
+
+const tasks = [];
+const base = { id: "20", priority: "high" };
+
+// Вызов 1: title = " Изучить localStorage "
+console.log("1)", validateTaskDraft({ ...base, title: " Изучить localStorage " }, tasks));
+// Ожидается: { ok: true, value: { id: 20, title: "Изучить localStorage", priority: "high" } }
+
+// Вызов 2: title = " "
+console.log("2)", validateTaskDraft({ ...base, title: " " }, tasks));
+// Ожидается: { ok: false, errors: { title: "Название не должно быть пустым." } }

@@ -149,3 +149,13 @@ const pr1 = [
 console.log(pr1);
 getPrioritySummary(pr1);
 console.log(pr1);
+
+//кр 1
+console.log("1 вызов demotasks")
+console.log(getPendingTasks(demoTasks))
+console.log("2 вызов []")
+console.log(getPendingTasks([]))
+
+console.log(setTaskCompleted(demoTasks,4,true))
+console.log(demoTasks)
+console.log(setTaskCompleted(demoTasks,777,true))
