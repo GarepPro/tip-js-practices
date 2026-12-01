@@ -13,3 +13,6 @@
 - [Практическая работа № 2](./practice-02/README.md)
 - [Практическая работа № 3](./practice-03/README.md)
 - [Практическая работа № 4](./practice-04/README.md)
+- [Практическая работа № 7](./practice-07/REPORT.md)
+- [Практическая работа № 8](./practice-08/REPORT.md)
+- [Практическая работа № 9](./practice-09/REPORT.md)
